@@ -47,6 +47,7 @@ And then there's my inexplicable appreciation for Fumos.
 
 ### The Sandbox
 
+* **[Moonlight-Visuals](https://github.com/TheRealCSol/Moonlight-Visuals)** — zero dependency animated dark-mode visuals driven by your GitHub contribution graph.
 * **[InHumanBot](https://github.com/TheRealCSol/InHumanBot)** — Modular WhatsApp economy & RPG bot.
 * **[ThreadLedger](https://github.com/TheRealCSol/ThreadLedger)** — Clean, lightweight web ledger.
 
