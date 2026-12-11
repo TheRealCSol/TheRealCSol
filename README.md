@@ -28,16 +28,20 @@ And then there's my inexplicable appreciation for Fumos.
 
 ---
 
-### Inventory
+### Setup
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,nodejs,linux,arch,git,github,sqlite,postgres,docker" alt="Inventory" />
+  <img src="https://cdn.simpleicons.org/python/8b949e" height="20" alt="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/typescript/8b949e" height="20" alt="TypeScript" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/8b949e" height="20" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/nodedotjs/8b949e" height="20" alt="Node.js" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/8b949e" height="20" alt="Linux" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/archlinux/8b949e" height="20" alt="Arch Linux" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/sqlite/8b949e" height="20" alt="SQLite" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql/8b949e" height="20" alt="PostgreSQL" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/8b949e" height="20" alt="Docker" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/8b949e" height="20" alt="Git" />
 </p>
-
-* **Systems & Linux** — internals, small tooling, and quiet tinkering
-* **Backend** — modular architecture, APIs, and databases
-* **Security** — testing, research, and finding out how things break
-* **Open source** — keeping the experiments that actually turn out useful
 
 ---
 
@@ -52,10 +56,16 @@ And then there's my inexplicable appreciation for Fumos.
 
 ### 月夜の記録
 
+<!--
+  Auto-updated every 6 hours by GitHub Actions using your real commit data.
+  Swap tsukiyo.svg with any of the other 3 generated visuals anytime:
+  - ./assets/tsukiyo.svg   (Moonlit Rain & Ripples)
+  - ./assets/astrolabe.svg (Commit Star Chart)
+  - ./assets/starfall.svg  (Subtle Gacha Sky)
+  - ./assets/ridgeline.svg (Quiet Topography)
+-->
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=TheRealCSol&theme=transparent&hide_border=true&ring=79c0ff&fire=79c0ff&currStreakLabel=79c0ff" alt="GitHub Streak" />
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TheRealCSol&bg_color=0d1117&color=c9d1d9&line=79c0ff&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+  <img src="./assets/tsukiyo.svg" alt="月夜の記録 — Live Commit Visual" width="100%" />
 </div>
 
 ---
