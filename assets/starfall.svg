@@ -27,11 +27,11 @@
         <circle cx="359.9" cy="30.5" r="2.4" fill="#ffffff"/>
       </g>
       <g class="meteor" style="animation-duration:3.75s;animation-delay:-0.90s;">
-        <line x1="601.1" y1="69.7" x2="659.1" y2="45.3" stroke="#79c0ff" stroke-width="1.2" stroke-linecap="round" opacity="0.85"/>
-        <circle cx="601.1" cy="69.7" r="1.5" fill="#ffffff"/>
+        <line x1="601.1" y1="69.7" x2="695.1" y2="30.2" stroke="#e3b341" stroke-width="1.9" stroke-linecap="round" opacity="0.85"/>
+        <circle cx="601.1" cy="69.7" r="2.4" fill="#ffffff"/>
       </g>
   <path d="M 1 174 Q 210 156 420 172 T 839 166 L 839 199 L 1 199 Z" fill="#0d1117" opacity="0.9"/>
   <text x="20" y="22" class="meta">STARFALL · RECENT COMMIT WISHES</text>
-  <text x="20" y="188" class="meta">21 TOTAL · RATE-UP IS A LIE</text>
+  <text x="20" y="188" class="meta">30 TOTAL · RATE-UP IS A LIE</text>
   <text x="820" y="188" text-anchor="end" class="meta">@TheRealCSol</text>
 </svg>
