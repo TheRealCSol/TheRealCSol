@@ -14,7 +14,7 @@
     </radialGradient>
     <mask id="moonMask">
       <rect width="840" height="200" fill="white"/>
-      <circle cx="771.6" cy="52.0" r="20" fill="black"/>
+      <circle cx="768.4" cy="52.0" r="20" fill="black"/>
     </mask>
     <clipPath id="skyClip">
       <rect x="0" y="0" width="840" height="122"/>
@@ -48,20 +48,20 @@
   <ellipse cx="748" cy="164" rx="18" ry="2.5" fill="#a5d6ff" opacity="0.05"/>
 
   
-      <ellipse cx="65.5" cy="178.4" rx="2" ry="0.6" fill="none" stroke="#58a6ff" stroke-width="0.9">
-        <animate attributeName="rx" values="2;10.7" dur="5.93s" begin="-1.10s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="0.6;2.3" dur="5.93s" begin="-1.10s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.65;0" dur="5.93s" begin="-1.10s" repeatCount="indefinite"/>
+      <ellipse cx="50.8" cy="178.4" rx="2" ry="0.6" fill="none" stroke="#58a6ff" stroke-width="0.9">
+        <animate attributeName="rx" values="2;10.7" dur="5.93s" begin="-0.55s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="0.6;2.3" dur="5.93s" begin="-0.55s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;0" dur="5.93s" begin="-0.55s" repeatCount="indefinite"/>
       </ellipse>
-      <ellipse cx="759.7" cy="174.5" rx="2" ry="0.6" fill="none" stroke="#58a6ff" stroke-width="0.9">
-        <animate attributeName="rx" values="2;21.0" dur="4.81s" begin="-2.20s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="0.6;4.6" dur="4.81s" begin="-2.20s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.65;0" dur="4.81s" begin="-2.20s" repeatCount="indefinite"/>
+      <ellipse cx="744.9" cy="174.5" rx="2" ry="0.6" fill="none" stroke="#58a6ff" stroke-width="0.9">
+        <animate attributeName="rx" values="2;21.0" dur="4.81s" begin="-1.65s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="0.6;4.6" dur="4.81s" begin="-1.65s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;0" dur="4.81s" begin="-1.65s" repeatCount="indefinite"/>
       </ellipse>
-      <ellipse cx="804.0" cy="169.2" rx="2" ry="0.6" fill="none" stroke="#58a6ff" stroke-width="0.9">
-        <animate attributeName="rx" values="2;18.9" dur="5.03s" begin="-3.85s" repeatCount="indefinite"/>
-        <animate attributeName="ry" values="0.6;4.1" dur="5.03s" begin="-3.85s" repeatCount="indefinite"/>
-        <animate attributeName="opacity" values="0.65;0" dur="5.03s" begin="-3.85s" repeatCount="indefinite"/>
+      <ellipse cx="789.2" cy="169.2" rx="2" ry="0.6" fill="none" stroke="#58a6ff" stroke-width="0.9">
+        <animate attributeName="rx" values="2;18.9" dur="5.03s" begin="-3.30s" repeatCount="indefinite"/>
+        <animate attributeName="ry" values="0.6;4.1" dur="5.03s" begin="-3.30s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;0" dur="5.03s" begin="-3.30s" repeatCount="indefinite"/>
       </ellipse>
 
   <text x="20" y="24" class="meta">月夜の記録 · TSUKIYO</text>
