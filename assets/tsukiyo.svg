@@ -14,7 +14,7 @@
     </radialGradient>
     <mask id="moonMask">
       <rect width="840" height="200" fill="white"/>
-      <circle cx="736.2" cy="52.0" r="20" fill="black"/>
+      <circle cx="735.2" cy="52.0" r="20" fill="black"/>
     </mask>
     <clipPath id="skyClip">
       <rect x="0" y="0" width="840" height="122"/>
